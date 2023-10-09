@@ -1,4 +1,4 @@
 # Привет из Назарово!
 ## Лабораторная 2
-https://bassmanoff.github.io/IP/lab2.html
+https://bassmanoff.github.io/IP/lab2/mail.html
 
